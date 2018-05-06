@@ -1,0 +1,12 @@
+1. Gráficos
+	1. [https://stackoverflow.com/questions/26467376/android-charting-libraries](https://stackoverflow.com/questions/26467376/android-charting-libraries)
+	1. [https://developers.google.com/chart/](https://developers.google.com/chart/)
+	1. [https://developer.android.com/training/data-storage/sqlite#java](https://developer.android.com/training/data-storage/sqlite#java)
+	1. [https://pusher.com/tutorials/realtime-table-android/](https://pusher.com/tutorials/realtime-table-android/)
+	1. [http://www.android-graphview.org/](http://www.android-graphview.org/)
+	1. [https://github.com/PhilJay/MPAndroidChart](https://github.com/PhilJay/MPAndroidChart)
+	1. [https://github.com/ddanny/achartengine](https://github.com/ddanny/achartengine)
+	1. [https://github.com/diogobernardino/WilliamChart](https://github.com/diogobernardino/WilliamChart)
+	1. [https://github.com/lecho/hellocharts-android](https://github.com/lecho/hellocharts-android)
+	1. [http://androidplot.com/](http://androidplot.com/)
+	1. [https://github.com/ddanny/achartengine](https://github.com/ddanny/achartengine)
