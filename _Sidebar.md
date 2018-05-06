@@ -1,4 +1,4 @@
-## Glosário
+## Glossário
 1. [Projeto](https://github.com/tsortbr/RegistroDeGlicosimetria/wiki/Projeto)
 1. Laboratórios
     * [Gráficos](https://github.com/tsortbr/RegistroDeGlicosimetria/wiki/Laborat%C3%B3rio-Android-Graphs-Apis)
