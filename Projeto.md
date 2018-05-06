@@ -1,4 +1,3 @@
-# Projeto
 
 ### Propriedades
 1. Android Studio - v2.3.3
