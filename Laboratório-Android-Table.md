@@ -9,7 +9,7 @@ Este laboratório tem o intuíto de decidir a melhor maneira de criar uma tabela
 1. Fácil de entendimento
 1. Atualizada
 1. Flexível
-1. Open source ou gratuíta
+1. Open source ou gratuita
 
 ### Pontos Negativos
 1. Sem documentação
