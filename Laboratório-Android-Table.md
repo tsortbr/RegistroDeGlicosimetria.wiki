@@ -16,6 +16,7 @@ Este laboratório tem o intuíto de decidir a melhor maneira de criar uma tabela
 1. Complexa de entendimento
 1. Desatualizada ou descontinuada
 1. Preço alto
+1. Não ter seu uso recomendado
 
 ## Ferramentas Analizadas
 1. 
