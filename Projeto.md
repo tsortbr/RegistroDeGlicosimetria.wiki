@@ -1,6 +1,6 @@
 
 ### Propriedades
-1. Android Studio - v2.3.3
+1. Android Studio - v3.1.2
 1. Aplicativo
     * Name - Glicosimetrias
     * Layout - Navigation Draw Activity
